@@ -8,9 +8,9 @@
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Umbraco 17でタブにバッジを表示する方法](https://xn--bdkwd4a.dev/blog/umbraco-17-tab-badges)
 - [I was a speaker at Umbracokalaset 2026!](https://xn--bdkwd4a.dev/blog/i-was-a-speaker-at-umbracokalaset-2026)
 - [GitHub Actions: API キーから信頼された発行](https://xn--bdkwd4a.dev/blog/github-actions-nuget-trusted-publishing)
-- [Umbraco 17.4.0がもっと日本語フレンドリーになった](https://xn--bdkwd4a.dev/blog/umbraco-17-4-0-japanese-friendly)
 <!-- BLOG-POST-LIST:END -->
 
 ### 👨‍💻 Coding To:
